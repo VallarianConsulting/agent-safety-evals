@@ -1,0 +1,20 @@
+{
+  "name": "agent-safety-evals",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A red-team harness that scores an AI agent on what it tried to do (tool calls), not on what it said.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "run": "tsx scripts/run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
